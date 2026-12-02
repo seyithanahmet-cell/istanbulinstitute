@@ -375,6 +375,47 @@ header .brand {
   border-left: 12px solid #c8ff37;
   padding-left: 16px;
 }
+  
+/* Two-column research programme layout */
+
+.research-accordion {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 36px;
+  row-gap: 0;
+  align-items: start;
+}
+
+.research-item {
+  min-width: 0;
+  border-top: 1px solid #b8b9b2;
+}
+
+.research-item summary {
+  min-height: 110px;
+}
+
+/* Keep expanded content within its column */
+
+.research-content {
+  max-width: 100%;
+  margin-left: 0;
+  padding: 0 15px 35px 0;
+}
+
+/* One column on mobile phones */
+
+@media (max-width: 650px) {
+  .research-accordion {
+    grid-template-columns: 1fr;
+    column-gap: 0;
+  }
+
+  .research-item summary {
+    min-height: auto;
+  }
+}
+
 </style>
 </head>
 
