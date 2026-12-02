@@ -4,335 +4,156 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>Istanbul Institute for Geopolitics | IIG</title>
-<meta name="description" content="Istanbul Institute for Geopolitics — an independent platform for geopolitical research, dialogue and intellectual exchange.">
+
+<meta name="description"
+content="Istanbul Institute for Geopolitics — an independent platform for geopolitical research, international dialogue and intellectual exchange.">
 
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 
 <style>
+
 :root {
-  --paper:#f6f2eb;
-  --ink:#171b19;
-  --muted:#626762;
-  --green:#c8ff37;
-  --line:#b8b9b2;
+  --paper: #f6f2eb;
+  --ink: #171b19;
+  --muted: #626762;
+  --green: #c8ff37;
+  --line: #b8b9b2;
 }
-* {box-sizing:border-box}
-html {scroll-behavior:smooth}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
-  font-family:"DM Sans",sans-serif;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
 }
-a {color:inherit;text-decoration:none}
-button {font:inherit;cursor:pointer}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
 .shell {
-  width:min(100% - 9%,1540px);
-  margin:auto;
+  width: min(91%, 1540px);
+  margin: auto;
 }
+
 .mono {
-  font-family:"DM Mono",monospace;
-  font-size:12px;
-  letter-spacing:.02em;
+  font-family: "DM Mono", monospace;
+  font-size: 12px;
+  letter-spacing: .02em;
 }
+
+/* HEADER */
+
 header {
-  display:flex;
-  align-items:flex-start;
-  justify-content:space-between;
-  padding:22px 0 15px;
-  border-bottom:1px solid var(--ink);
-  gap:30px;
-  position:relative;
-  z-index:10;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 22px 0 15px;
+  border-bottom: 1px solid var(--ink);
+  gap: 30px;
+  position: relative;
+  z-index: 10;
 }
+
 .brand {
-  font-size:21px;
-  font-weight:700;
-  letter-spacing:-1px;
-  line-height:1.08;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  line-height: 1.08;
+  border-left: 12px solid var(--green);
+  padding-left: 16px;
 }
+
 nav {
-  display:flex;
-  gap:35px;
-  flex-wrap:wrap;
-  padding-top:8px;
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  padding-top: 8px;
 }
+
 nav a {
-  font-family:"DM Mono",monospace;
-  font-size:12px;
-  font-weight:500;
-  padding-bottom:5px;
+  font-family: "DM Mono", monospace;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  padding-bottom: 5px;
 }
+
 nav a:hover {
-  box-shadow:inset 0 -5px var(--green);
+  box-shadow: inset 0 -5px var(--green);
 }
+
 .menu-button {
-  display:none;
-  background:transparent;
-  border:1px solid var(--ink);
-  padding:9px 12px;
+  display: none;
+  background: transparent;
+  border: 1px solid var(--ink);
+  padding: 9px 12px;
 }
+
+/* HERO */
+
 .hero {
-  position:relative;
-  min-height:465px;
-  display:flex;
-  align-items:center;
-  overflow:hidden;
+  position: relative;
+  min-height: 510px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
 }
+
 .hero-art {
-  position:absolute;
-  inset:0;
-  background-image:url("istanbul-bosphorus-charcoal.webp");
-  background-position:center center;
-  background-size:100% 100%;
-  background-repeat:no-repeat;
-  z-index:0;
+  position: absolute;
+  inset: 0;
+  background-image:
+    url("istanbul-bosphorus-charcoal.webp");
+  background-position: center center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  z-index: 0;
 }
+
 .hero-inner {
-  position:relative;
-  z-index:1;
-  padding:35px 5.5% 45px;
-  width:100%;
+  position: relative;
+  z-index: 1;
+  padding: 35px 5.5% 45px;
+  width: 100%;
 }
+
 .hero h1 {
-  font-size:clamp(54px,6vw,100px);
-  line-height:.96;
-  letter-spacing:-.065em;
-  font-weight:700;
-  margin:0;
-  max-width:740px;
+  font-size: clamp(54px, 6vw, 100px);
+  line-height: .96;
+  letter-spacing: -.065em;
+  font-weight: 700;
+  margin: 0;
+  max-width: 740px;
 }
+
 .underlined {
-  display:inline-block;
-  box-shadow:inset 0 -0.105em var(--green);
+  display: inline-block;
+  box-shadow: inset 0 -.105em var(--green);
 }
+
 .subtitle {
-  font-family:"Instrument Serif",serif;
-  font-style:italic;
-  font-size:clamp(25px,3vw,43px);
-  margin:22px 0 0;
-  line-height:1.1;
+  font-family: "Instrument Serif", serif;
+  font-style: italic;
+  font-size: clamp(25px, 3vw, 43px);
+  line-height: 1.1;
 }
-.section {
-  padding:85px 0;
-  border-top:1px solid var(--line);
-}
-.section-heading {
-  display:grid;
-  grid-template-columns:1fr 2fr;
-  gap:45px;
-  margin-bottom:48px;
-}
-.section-label {
-  font-family:"DM Mono",monospace;
-  font-size:12px;
-}
-.section-title {
-  font-size:clamp(37px,5vw,75px);
-  letter-spacing:-.055em;
-  line-height:1.04;
-  font-weight:500;
-  margin:0;
-}
-.section-title em,
-.feature em {
-  font-family:"Instrument Serif",serif;
-  font-weight:400;
-}
-.green-underline {
-  box-shadow:inset 0 -0.13em var(--green);
-}
-.about-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:7%;
-  padding:25px 0 70px;
-}
-.about-lead {
-  font-size:clamp(26px,2.7vw,43px);
-  line-height:1.32;
-  letter-spacing:-.035em;
-  margin:0;
-}
-.about-text {
-  font-size:17px;
-  line-height:1.75;
-}
-.about-text p:first-child {margin-top:0}
-.aim {
-  margin-top:40px;
-  border-left:7px solid var(--green);
-  padding-left:22px;
-  font-size:20px;
-  line-height:1.5;
-}
-.features {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  border-top:1px solid var(--line);
-  padding:30px 0 55px;
-}
-.feature {
-  font-size:clamp(21px,2.1vw,33px);
-  line-height:1.12;
-  letter-spacing:-.025em;
-  padding:0 23px;
-  border-right:1px solid var(--line);
-}
-.feature:first-child {padding-left:0}
-.feature:last-child {border:0}
-.programme {
-  display:grid;
-  grid-template-columns:85px 1.1fr 1fr;
-  gap:35px;
-  padding:35px 0;
-  border-top:1px solid var(--line);
-}
-.programme-number {
-  font-family:"DM Mono",monospace;
-  font-size:13px;
-  background:var(--green);
-  width:max-content;
-  height:max-content;
-  padding:8px;
-}
-.programme h3 {
-  font-size:clamp(25px,2.7vw,40px);
-  line-height:1.12;
-  font-weight:500;
-  letter-spacing:-.035em;
-  margin:0;
-}
-.programme p {
-  margin:0 0 15px;
-  line-height:1.65;
-}
-.programme ul {
-  margin:0;
-  padding-left:20px;
-  line-height:1.8;
-  color:#424742;
-}
-.publication-grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:0 45px;
-}
-.publication {
-  border-top:1px solid var(--line);
-  padding:25px 0 35px;
-}
-.publication h3 {
-  font-size:29px;
-  font-weight:500;
-  margin:0 0 12px;
-}
-.publication p {line-height:1.7}
-.dark-section {
-  background:var(--ink);
-  color:var(--paper);
-  padding:85px 0;
-}
-.dark-section .section-title {
-  color:var(--paper);
-}
-.event {
-  display:grid;
-  grid-template-columns:1fr 2fr;
-  gap:35px;
-  border-top:1px solid #555a55;
-  padding:25px 0;
-}
-.event h3 {
-  font-size:25px;
-  margin:0;
-  font-weight:500;
-}
-.event p {margin:0;line-height:1.7}
-.contact-copy {
-  max-width:760px;
-  font-size:21px;
-  line-height:1.65;
-}
-footer {
-  border-top:1px solid var(--line);
-  padding:35px 0 50px;
-  display:flex;
-  justify-content:space-between;
-  gap:25px;
-}
-footer strong {font-size:21px}
-footer p {color:var(--muted)}
-@media(max-width:900px) {
-  .shell {width:90%}
-  nav {gap:15px}
-  .hero {min-height:420px}
-  .hero h1 {font-size:clamp(52px,8vw,76px)}
-  .features {grid-template-columns:repeat(2,1fr);gap:25px}
-  .feature:nth-child(2) {border:0}
-  .programme {grid-template-columns:55px 1fr}
-  .programme > div:last-child {grid-column:2}
-}
-@media(max-width:650px) {
-  .shell {width:90%}
-  header {align-items:center}
-  .brand {font-size:17px}
-  .menu-button {display:block}
-  nav {
-    display:none;
-    position:absolute;
-    top:100%;
-    left:0;
-    right:0;
-    background:var(--paper);
-    padding:25px;
-    border:1px solid var(--line);
-    flex-direction:column;
-    gap:20px;
-  }
-  nav.open {display:flex}
-  .hero {
-    min-height:540px;
-    align-items:flex-start;
-  }
-  .hero-art {
-    background-size:contain;
-    background-position:center bottom;
-  }
-  .hero-inner {padding-top:40px}
-  .hero h1 {
-    font-size:clamp(47px,11vw,70px);
-  }
-  .subtitle {
-    font-size:27px;
-    max-width:330px;
-  }
-  .section {padding:55px 0}
-  .section-heading,
-  .about-grid,
-  .publication-grid,
-  .event {
-    grid-template-columns:1fr;
-    gap:20px;
-  }
-  .about-grid {padding:30px 0}
-  .features {gap:0}
-  .feature {
-    font-size:23px;
-    padding:20px 12px;
-    border-bottom:1px solid var(--line);
-  }
-  .feature:first-child {padding-left:12px}
-  .programme {
-    grid-template-columns:1fr;
-    gap:15px;
-  }
-  .programme > div:last-child {grid-column:1}
-  footer {flex-direction:column}
-}
-  
-/* Neon-green underlines for the subtitle */
 
 .hero .subtitle {
   display: flex;
@@ -341,6 +162,7 @@ footer p {color:var(--muted)}
   gap: 8px;
   width: fit-content;
   max-width: 100%;
+  margin-top: 55px;
   background: transparent;
   padding: 0;
 }
@@ -349,34 +171,105 @@ footer p {color:var(--muted)}
   display: inline-block;
   width: fit-content;
   max-width: 100%;
-  border-bottom: 3px solid #c8ff37;
+  border-bottom: 3px solid var(--green);
   padding-bottom: 3px;
   line-height: 1.15;
 }
-/* Larger navigation menu */
 
-nav a {
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
+/* GENERAL SECTIONS */
+
+.section {
+  padding: 85px 0;
+  border-top: 1px solid var(--line);
 }
 
-nav {
-  gap: 28px;
+.section-heading {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 45px;
+  margin-bottom: 48px;
 }
-  /* Move the subtitle lower */
 
-.hero .subtitle {
-  margin-top: 55px;
+.section-label {
+  font-family: "DM Mono", monospace;
+  font-size: 12px;
 }
-  /* Bold neon-green column beside IIG name */
 
-header .brand {
-  border-left: 12px solid #c8ff37;
-  padding-left: 16px;
+.section-title {
+  font-size: clamp(37px, 5vw, 75px);
+  letter-spacing: -.055em;
+  line-height: 1.04;
+  font-weight: 500;
+  margin: 0;
 }
-  
-/* Two-column research programme layout */
+
+.section-title em,
+.feature em {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+}
+
+.green-underline {
+  box-shadow: inset 0 -.13em var(--green);
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7%;
+  padding: 25px 0 70px;
+}
+
+.about-lead {
+  font-size: clamp(26px, 2.7vw, 43px);
+  line-height: 1.32;
+  letter-spacing: -.035em;
+  margin: 0;
+}
+
+.about-text {
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.about-text p:first-child {
+  margin-top: 0;
+}
+
+.aim {
+  margin-top: 40px;
+  border-left: 7px solid var(--green);
+  padding-left: 22px;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--line);
+  padding: 30px 0 55px;
+}
+
+.feature {
+  font-size: clamp(21px, 2.1vw, 33px);
+  line-height: 1.12;
+  letter-spacing: -.025em;
+  padding: 0 23px;
+  border-right: 1px solid var(--line);
+}
+
+.feature:first-child {
+  padding-left: 0;
+}
+
+.feature:last-child {
+  border: 0;
+}
+
+/* INTERACTIVE RESEARCH GRID */
 
 .research-accordion {
   display: grid;
@@ -388,24 +281,290 @@ header .brand {
 
 .research-item {
   min-width: 0;
-  border-top: 1px solid #b8b9b2;
+  border-top: 1px solid var(--line);
 }
 
 .research-item summary {
-  min-height: 110px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 115px;
+  padding: 25px 0;
+  cursor: pointer;
+  list-style: none;
 }
 
-/* Keep expanded content within its column */
+.research-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.research-number {
+  background: var(--green);
+  padding: 9px 11px;
+  font-family: "DM Mono", monospace;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.research-name {
+  flex: 1;
+  font-size: clamp(23px, 2.5vw, 36px);
+  font-weight: 500;
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+
+.research-toggle::after {
+  content: "+";
+  font-size: 30px;
+  font-weight: 300;
+}
+
+.research-item[open] .research-toggle::after {
+  content: "−";
+}
+
+.research-item summary:hover .research-name {
+  text-decoration: underline;
+  text-decoration-color: var(--green);
+  text-decoration-thickness: 4px;
+  text-underline-offset: 6px;
+}
+
+.research-item summary:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
 
 .research-content {
   max-width: 100%;
   margin-left: 0;
-  padding: 0 15px 35px 0;
+  padding: 0 20px 35px 0;
 }
 
-/* One column on mobile phones */
+.research-content p {
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.research-content h4 {
+  margin-top: 28px;
+  font-family: "DM Mono", monospace;
+  font-size: 12px;
+  letter-spacing: .05em;
+}
+
+.research-content ul {
+  padding-left: 22px;
+  line-height: 1.9;
+  color: #424742;
+}
+
+/* PUBLICATIONS */
+
+.publication-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 45px;
+}
+
+.publication {
+  border-top: 1px solid var(--line);
+  padding: 25px 0 35px;
+}
+
+.publication h3 {
+  font-size: 29px;
+  font-weight: 500;
+  margin: 0 0 12px;
+}
+
+.publication p {
+  line-height: 1.7;
+}
+
+/* EVENTS */
+
+.dark-section {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 85px 0;
+}
+
+.dark-section .section-title {
+  color: var(--paper);
+}
+
+.event {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 35px;
+  border-top: 1px solid #555a55;
+  padding: 25px 0;
+}
+
+.event h3 {
+  font-size: 25px;
+  margin: 0;
+  font-weight: 500;
+}
+
+.event p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* CONTACT */
+
+.contact-copy {
+  max-width: 760px;
+  font-size: 21px;
+  line-height: 1.65;
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 35px 0 50px;
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+footer strong {
+  font-size: 21px;
+}
+
+footer p {
+  color: var(--muted);
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+  .shell {
+    width: 90%;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 460px;
+  }
+
+  .hero h1 {
+    font-size: clamp(52px, 8vw, 76px);
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .feature:nth-child(2) {
+    border: 0;
+  }
+}
+
+/* MOBILE */
 
 @media (max-width: 650px) {
+
+  .shell {
+    width: 90%;
+  }
+
+  header {
+    align-items: center;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--paper);
+    padding: 25px;
+    border: 1px solid var(--line);
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 560px;
+    align-items: flex-start;
+  }
+
+  .hero-art {
+    background-size: contain;
+    background-position: center bottom;
+  }
+
+  .hero-inner {
+    padding-top: 40px;
+  }
+
+  .hero h1 {
+    font-size: clamp(47px, 11vw, 70px);
+  }
+
+  .hero .subtitle {
+    font-size: 27px;
+    margin-top: 35px;
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+
+  .section-heading,
+  .about-grid,
+  .publication-grid,
+  .event {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-grid {
+    padding: 30px 0;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+  }
+
+  .feature {
+    font-size: 23px;
+    padding: 20px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .feature:first-child {
+    padding-left: 12px;
+  }
+
   .research-accordion {
     grid-template-columns: 1fr;
     column-gap: 0;
@@ -413,6 +572,21 @@ header .brand {
 
   .research-item summary {
     min-height: auto;
+    padding: 22px 0;
+    gap: 15px;
+  }
+
+  .research-name {
+    font-size: 23px;
+  }
+
+  .research-content {
+    margin-left: 0;
+    padding: 0 0 30px;
+  }
+
+  footer {
+    flex-direction: column;
   }
 }
 
@@ -421,227 +595,535 @@ header .brand {
 
 <body>
 
+<!-- HEADER -->
+
 <div class="shell">
 <header>
+
   <a class="brand" href="#home">
-    Istanbul<br>Institute for<br>Geopolitics
+    Istanbul<br>
+    Institute for<br>
+    Geopolitics
   </a>
-  <button class="menu-button" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Toggle navigation">MENU ☰</button>
-  <nav>
+
+  <button class="menu-button"
+    aria-label="Toggle navigation"
+    aria-expanded="false"
+    aria-controls="main-nav"
+    onclick="
+      const nav = document.getElementById('main-nav');
+      const open = nav.classList.toggle('open');
+      this.setAttribute('aria-expanded', open);
+    ">
+    MENU ☰
+  </button>
+
+  <nav id="main-nav">
     <a href="#about">01 / ABOUT IIG</a>
     <a href="#research">02 / RESEARCH</a>
     <a href="#publications">03 / PUBLICATIONS</a>
     <a href="#events">04 / EVENTS</a>
     <a href="#contact">05 / CONTACT</a>
   </nav>
+
 </header>
 </div>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
+
   <div class="hero-art"></div>
+
   <div class="shell hero-inner">
+
     <h1>
       <span class="underlined">Istanbul</span><br>
       Institute for<br>
       Geopolitics
     </h1>
-<p class="subtitle">
-  <span class="subtitle-line">Between continents.</span>
-  <span class="subtitle-line">Across perspectives.</span>
-</p>
+
+    <p class="subtitle">
+      <span class="subtitle-line">
+        Between continents.
+      </span>
+      <span class="subtitle-line">
+        Across perspectives.
+      </span>
+    </p>
+
   </div>
+
 </section>
 
 <main>
 
+<!-- ABOUT -->
+
 <section class="shell" id="about">
+
   <div class="about-grid">
+
     <div>
+
       <p class="about-lead">
-        The Istanbul Institute for Geopolitics is an independent, internationally oriented platform for research, dialogue and intellectual exchange.
+        The Istanbul Institute for Geopolitics is an
+        independent, internationally oriented platform
+        for research, dialogue and intellectual exchange.
       </p>
+
       <div class="aim">
-        Our aim is to make Istanbul a hub for meaningful geopolitical discussion across borders and disciplines.
+        Our aim is to make Istanbul a hub for meaningful
+        geopolitical discussion across borders and disciplines.
       </div>
+
     </div>
+
     <div class="about-text">
-      <p>Istanbul Institute seeks to bring together academics, researchers, policymakers, diplomats and professionals to examine the political, economic, technological and security challenges shaping the contemporary world.</p>
-      <p>Located at the intersection of Europe and Asia, Istanbul has long connected political traditions, commercial networks and intellectual communities. Istanbul Institute seeks to turn that geographical position into a platform for cross-regional dialogue.</p>
-      <p>Through research programmes, publications, conferences, roundtables and seminars, the Institute aims to encourage rigorous analysis, diverse perspectives and constructive exchange between scholarship and practice.</p>
+
+      <p>
+        The Istanbul Institute for Geopolitics seeks to bring
+        together academics, researchers, policymakers,
+        diplomats and professionals to examine the political,
+        economic, technological and security challenges
+        shaping the contemporary world.
+      </p>
+
+      <p>
+        Located at the intersection of Europe and Asia,
+        Istanbul has long connected political traditions,
+        commercial networks and intellectual communities.
+        The Institute seeks to turn that geographical position
+        into a platform for cross-regional dialogue.
+      </p>
+
+      <p>
+        Through research programmes, publications,
+        conferences, roundtables and seminars,
+        the Institute aims to encourage rigorous analysis,
+        diverse perspectives and constructive exchange
+        between scholarship and practice.
+      </p>
+
     </div>
+
   </div>
 
   <div class="features">
+
     <div class="feature">
       A meeting point<br>
       for <em class="green-underline">ideas and expertise.</em>
     </div>
+
     <div class="feature">
       Research made<br>
       <em class="green-underline">accessible.</em>
     </div>
+
     <div class="feature">
       Policy-relevant<br>
       <span class="green-underline">analysis.</span>
     </div>
+
     <div class="feature">
       A platform for<br>
       <span class="green-underline">strategic dialogue.</span>
     </div>
+
   </div>
+
 </section>
+
+<!-- RESEARCH -->
 
 <section class="section" id="research">
+
 <div class="shell">
+
   <div class="section-heading">
-    <div class="section-label">02 / RESEARCH</div>
-    <h2 class="section-title">Four fields of <em class="green-underline">inquiry.</em></h2>
+
+    <div class="section-label">
+      02 / RESEARCH
+    </div>
+
+    <h2 class="section-title">
+      Four fields of
+      <em class="green-underline">inquiry.</em>
+    </h2>
+
   </div>
 
-  <article class="programme">
-    <div class="programme-number">01</div>
-    <h3>Emerging Technology<br>and Risks</h3>
-    <div>
-      <p>The Emerging Technology and Risks Programme (ETRP) examines how technological developments are reshaping international relations, strategic competition and global security.</p>
-      <ul>
-        <li>Artificial intelligence and geopolitics</li>
-        <li>Cybersecurity and cyber conflict</li>
-        <li>Technological sovereignty</li>
-        <li>Critical and dual-use technologies</li>
-        <li>Space technologies and security</li>
-        <li>Technology governance and emerging risks</li>
-      </ul>
-    </div>
-  </article>
+  <div class="research-accordion">
 
-  <article class="programme">
-    <div class="programme-number">02</div>
-    <h3>Economics<br>and Trade</h3>
-    <div>
-      <p>The Economics and Trade Programme (ETP) explores the relationship between economic power, global interdependence and geopolitical developments.</p>
-      <ul>
-        <li>Geoeconomics and economic statecraft</li>
-        <li>International trade and economic governance</li>
-        <li>Economic sanctions and restrictions</li>
-        <li>Supply chains and economic resilience</li>
-        <li>Energy geopolitics and critical resources</li>
-        <li>Trade corridors and infrastructure connectivity</li>
-      </ul>
-    </div>
-  </article>
+    <!-- PROGRAMME 01 -->
 
-  <article class="programme">
-    <div class="programme-number">03</div>
-    <h3>Defence and<br>Military Strategy</h3>
-    <div>
-      <p>The Defence and Military Strategy Programme (DMSP) examines military power, defence policy, strategic doctrines and the changing character of warfare.</p>
-      <ul>
-        <li>Military strategy and strategic doctrine</li>
-        <li>Defence policy and modernization</li>
-        <li>Deterrence and strategic stability</li>
-        <li>Military innovation and emerging technologies</li>
-        <li>Maritime security and naval strategy</li>
-        <li>Defence industries and military alliances</li>
-      </ul>
-    </div>
-  </article>
+    <details class="research-item">
 
-  <article class="programme">
-    <div class="programme-number">04</div>
-    <h3>International Security<br>and Conflict</h3>
-    <div>
-      <p>The International Security & Conflict Programme (ISCP) examines international security, geopolitical competition, regional instability and armed conflict.</p>
-      <ul>
-        <li>Great-power relations and international order</li>
-        <li>Regional conflicts and security dynamics</li>
-        <li>Conflict prevention and resolution</li>
-        <li>Diplomacy, mediation and peace processes</li>
-        <li>International security institutions</li>
-        <li>Hybrid threats and regional security</li>
-      </ul>
-    </div>
-  </article>
+      <summary>
+        <span class="research-number">01</span>
+        <span class="research-name">
+          Emerging Technology and Risks
+        </span>
+        <span class="research-toggle" aria-hidden="true"></span>
+      </summary>
+
+      <div class="research-content">
+
+        <p>
+          The Emerging Technology and Risks Programme (ETRP)
+          examines how technological developments are reshaping
+          international relations, strategic competition and
+          global security.
+        </p>
+
+        <h4>KEY RESEARCH AREAS</h4>
+
+        <ul>
+          <li>Artificial intelligence and geopolitics</li>
+          <li>Cybersecurity and cyber conflict</li>
+          <li>Technological sovereignty</li>
+          <li>Critical and dual-use technologies</li>
+          <li>Space technologies and security</li>
+          <li>Technology governance and emerging risks</li>
+        </ul>
+
+      </div>
+
+    </details>
+
+    <!-- PROGRAMME 02 -->
+
+    <details class="research-item">
+
+      <summary>
+        <span class="research-number">02</span>
+        <span class="research-name">
+          Economics and Trade
+        </span>
+        <span class="research-toggle" aria-hidden="true"></span>
+      </summary>
+
+      <div class="research-content">
+
+        <p>
+          The Economics and Trade Programme (ETP) explores
+          the relationship between economic power,
+          global interdependence and geopolitical developments.
+        </p>
+
+        <h4>KEY RESEARCH AREAS</h4>
+
+        <ul>
+          <li>Geoeconomics and economic statecraft</li>
+          <li>International trade and economic governance</li>
+          <li>Economic sanctions and restrictions</li>
+          <li>Supply chains and economic resilience</li>
+          <li>Energy geopolitics and critical resources</li>
+          <li>Trade corridors and infrastructure connectivity</li>
+        </ul>
+
+      </div>
+
+    </details>
+
+    <!-- PROGRAMME 03 -->
+
+    <details class="research-item">
+
+      <summary>
+        <span class="research-number">03</span>
+        <span class="research-name">
+          Defence and Military Strategy
+        </span>
+        <span class="research-toggle" aria-hidden="true"></span>
+      </summary>
+
+      <div class="research-content">
+
+        <p>
+          The Defence and Military Strategy Programme (DMSP)
+          examines military power, defence policy,
+          strategic doctrines and the changing
+          character of warfare.
+        </p>
+
+        <h4>KEY RESEARCH AREAS</h4>
+
+        <ul>
+          <li>Military strategy and strategic doctrine</li>
+          <li>Defence policy and modernization</li>
+          <li>Deterrence and strategic stability</li>
+          <li>Military innovation and emerging technologies</li>
+          <li>Maritime security and naval strategy</li>
+          <li>Defence industries and military alliances</li>
+        </ul>
+
+      </div>
+
+    </details>
+
+    <!-- PROGRAMME 04 -->
+
+    <details class="research-item">
+
+      <summary>
+        <span class="research-number">04</span>
+        <span class="research-name">
+          International Security and Conflict
+        </span>
+        <span class="research-toggle" aria-hidden="true"></span>
+      </summary>
+
+      <div class="research-content">
+
+        <p>
+          The International Security &amp; Conflict Programme
+          (ISCP) examines international security,
+          geopolitical competition, regional instability
+          and armed conflict.
+        </p>
+
+        <h4>KEY RESEARCH AREAS</h4>
+
+        <ul>
+          <li>Great-power relations and international order</li>
+          <li>Regional conflicts and security dynamics</li>
+          <li>Conflict prevention and resolution</li>
+          <li>Diplomacy, mediation and peace processes</li>
+          <li>International security institutions</li>
+          <li>Hybrid threats and regional security</li>
+        </ul>
+
+      </div>
+
+    </details>
+
+  </div>
+
 </div>
+
 </section>
+
+<!-- PUBLICATIONS -->
 
 <section class="section" id="publications">
+
 <div class="shell">
+
   <div class="section-heading">
-    <div class="section-label">03 / PUBLICATIONS</div>
-    <h2 class="section-title">Research made <em class="green-underline">accessible.</em></h2>
+
+    <div class="section-label">
+      03 / PUBLICATIONS
+    </div>
+
+    <h2 class="section-title">
+      Research made
+      <em class="green-underline">accessible.</em>
+    </h2>
+
   </div>
+
   <div class="publication-grid">
+
     <article class="publication">
+
       <h3>Research Papers</h3>
-      <p>In-depth studies examining geopolitical developments, international trends and strategic challenges.</p>
+
+      <p>
+        In-depth studies examining geopolitical developments,
+        international trends and strategic challenges.
+      </p>
+
     </article>
+
     <article class="publication">
+
       <h3>Policy Briefs</h3>
-      <p>Concise, evidence-based assessments of geopolitical issues and their implications for decision-makers.</p>
+
+      <p>
+        Concise, evidence-based assessments of geopolitical
+        issues and their implications for decision-makers.
+      </p>
+
     </article>
+
     <article class="publication">
-      <h3>Analysis & Commentary</h3>
-      <p>Timely expert perspectives addressing contemporary international developments and emerging geopolitical trends.</p>
+
+      <h3>Analysis &amp; Commentary</h3>
+
+      <p>
+        Timely expert perspectives addressing contemporary
+        international developments and emerging geopolitical trends.
+      </p>
+
     </article>
+
     <article class="publication">
+
       <h3>Reports</h3>
-      <p>Thematic research publications, expert assessments and findings from collaborative initiatives.</p>
+
+      <p>
+        Thematic research publications, expert assessments
+        and findings from collaborative initiatives.
+      </p>
+
     </article>
+
   </div>
+
 </div>
+
 </section>
+
+<!-- EVENTS -->
 
 <section class="dark-section" id="events">
+
 <div class="shell">
+
   <div class="section-heading">
-    <div class="section-label">04 / EVENTS</div>
-    <h2 class="section-title">A meeting point for <em class="green-underline">dialogue.</em></h2>
+
+    <div class="section-label">
+      04 / EVENTS
+    </div>
+
+    <h2 class="section-title">
+      A meeting point for
+      <em class="green-underline">dialogue.</em>
+    </h2>
+
   </div>
+
   <div class="event">
-    <h3>Conferences & Forums</h3>
-    <p>International gatherings bringing together experts to examine major geopolitical developments and strategic challenges.</p>
+
+    <h3>Conferences &amp; Forums</h3>
+
+    <p>
+      International gatherings bringing together experts
+      to examine major geopolitical developments
+      and strategic challenges.
+    </p>
+
   </div>
+
   <div class="event">
+
     <h3>Expert Roundtables</h3>
-    <p>Focused discussions encouraging substantive exchange among academics, policymakers and practitioners.</p>
+
+    <p>
+      Focused discussions encouraging substantive exchange
+      among academics, policymakers and practitioners.
+    </p>
+
   </div>
+
   <div class="event">
-    <h3>Seminars & Lectures</h3>
-    <p>Public and specialist events exploring geopolitical questions, current research and international developments.</p>
+
+    <h3>Seminars &amp; Lectures</h3>
+
+    <p>
+      Public and specialist events exploring geopolitical
+      questions, current research and international developments.
+    </p>
+
   </div>
+
   <div class="event">
-    <h3>Workshops & Online Dialogues</h3>
-    <p>Interdisciplinary workshops, webinars and virtual discussions connecting participants across geographical boundaries.</p>
+
+    <h3>Workshops &amp; Online Dialogues</h3>
+
+    <p>
+      Interdisciplinary workshops, webinars and virtual
+      discussions connecting participants across
+      geographical boundaries.
+    </p>
+
   </div>
+
 </div>
+
 </section>
 
+<!-- CONTACT -->
+
 <section class="section" id="contact">
+
 <div class="shell">
+
   <div class="section-heading">
-    <div class="section-label">05 / CONTACT</div>
-    <h2 class="section-title">Start a <em class="green-underline">conversation.</em></h2>
+
+    <div class="section-label">
+      05 / CONTACT
+    </div>
+
+    <h2 class="section-title">
+      Start a
+      <em class="green-underline">conversation.</em>
+    </h2>
+
   </div>
+
   <div class="contact-copy">
-    <p>The Istanbul Institute for Geopolitics welcomes inquiries from academics, researchers, policymakers, diplomats, professionals and organizations interested in its research and activities.</p>
-    <p>For general inquiries, research contributions, events or collaboration opportunities, please contact the Institute through its official communication channels.</p>
-    <p><em>.</em></p>
+
+    <p>
+      The Istanbul Institute for Geopolitics welcomes
+      inquiries from academics, researchers, policymakers,
+      diplomats, professionals and organizations interested
+      in its research and activities.
+    </p>
+
+    <p>
+      For general inquiries, research contributions,
+      events or collaboration opportunities,
+      please contact the Institute through
+      its official communication channels.
+    </p>
+
   </div>
+
 </div>
+
 </section>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer class="shell">
+
   <div>
-    <strong>Istanbul Institute for Geopolitics</strong>
-    <p>Between continents. Across perspectives.</p>
+
+    <strong>
+      Istanbul Institute for Geopolitics
+    </strong>
+
+    <p>
+      Between continents. Across perspectives.
+    </p>
+
   </div>
+
   <div class="mono">
+
     ISTANBUL · TÜRKIYE<br>
     © IIG
+
   </div>
+
 </footer>
+
+<script>
+/* Close the mobile menu after selecting a link */
+
+document.querySelectorAll("#main-nav a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    document.getElementById("main-nav").classList.remove("open");
+    document.querySelector(".menu-button")
+      .setAttribute("aria-expanded", "false");
+  });
+});
+</script>
 
 </body>
 </html>
