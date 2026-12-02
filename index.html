@@ -1,29 +1,559 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Istanbul Institute for Geopolitics — independent geopolitical research and dialogue at the crossroads of Europe and Asia."><title>IIG — Istanbul Institute for Geopolitics</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Istanbul Institute for Geopolitics | IIG</title>
+<meta name="description" content="Istanbul Institute for Geopolitics — an independent platform for geopolitical research, dialogue and intellectual exchange.">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap');
-:root{--paper:#f2f1eb;--ink:#171b19;--muted:#626762;--line:#bfc2b9;--acid:#c8ff37;--dark:#19201c}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{cursor:pointer}.shell{max-width:1510px;margin:auto;padding:0 5.1%}.mono{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase}.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}.mast{border-bottom:1px solid var(--ink);position:relative;z-index:10;background:var(--paper)}.mast-inner{display:flex;align-items:center;justify-content:space-between;min-height:100px;gap:20px}.brand{display:flex;align-items:center;gap:14px}.mark{width:65px;height:65px;background:var(--acid);display:grid;place-items:center;font-family:'DM Mono';font-weight:500;font-size:27px;letter-spacing:-3px;padding-right:4px}.brandname{font-size:13px;line-height:1.35;font-weight:700;letter-spacing:.015em}.nav{display:flex;align-items:center;gap:27px}.nav a{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.045em;padding:12px 0;border-bottom:2px solid transparent}.nav a:hover,.nav a.active{border-color:var(--ink)}.nav .contact-link{background:var(--ink);color:var(--paper);padding:13px 18px}.menu-toggle{display:none;background:none;border:1px solid var(--ink);padding:11px 13px}.eyebrow{display:flex;align-items:center;gap:12px}.dot{width:8px;height:8px;background:var(--acid);border:1px solid var(--ink);display:inline-block}.hero{padding-top:65px}.hero-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:17px}.hero-top .mono:last-child{color:var(--muted)}.hero-title{font-size:clamp(76px,11.5vw,174px);line-height:.83;letter-spacing:-.09em;margin:48px 0 37px;font-weight:600;max-width:1250px}.hero-title em{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.045em}.hero-title .highlight{display:inline-block;position:relative;z-index:0}.hero-title .highlight:after{content:'';height:14%;background:var(--acid);position:absolute;bottom:4%;left:1%;right:-2%;z-index:-1}.hero-lower{display:grid;grid-template-columns:1.2fr .8fr;gap:7%;align-items:end;padding-bottom:58px}.hero-statement{font-size:clamp(19px,2.3vw,31px);line-height:1.38;letter-spacing:-.035em;max-width:740px}.hero-aside{border-top:1px solid var(--ink);padding-top:15px;display:flex;justify-content:space-between;gap:15px;align-items:start}.hero-aside p{font-size:13px;line-height:1.6;max-width:240px;margin:0}.arrow{font-size:28px}.visual{background:var(--dark);color:var(--paper);min-height:380px;position:relative;overflow:hidden}.visual-grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff16 1px,transparent 1px),linear-gradient(90deg,#ffffff16 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(90deg,transparent,#000)}.visual-inner{display:grid;grid-template-columns:1fr 1fr;min-height:380px;align-items:end;position:relative;padding:40px 5.1%;max-width:1510px;margin:auto}.visual h2{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(44px,6vw,90px);font-weight:400;line-height:.98;max-width:720px;margin:0}.visual h2 i{color:var(--acid);font-weight:400}.visual-right{display:flex;justify-content:flex-end;align-items:flex-end}.visual-right svg{width:min(100%,350px);height:auto}.section{padding:110px 0}.section-header{display:grid;grid-template-columns:1fr 2fr;gap:40px;border-top:1px solid var(--ink);padding-top:20px;margin-bottom:55px}.section-label{font-family:'DM Mono';font-size:12px}.section-title{font-size:clamp(43px,5.4vw,79px);letter-spacing:-.065em;line-height:1.03;margin:0;font-weight:500}.section-title em{font-family:'Instrument Serif';font-weight:400}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%}.about-grid p{font-size:18px;line-height:1.7;margin:0 0 22px}.about-grid .large{font-size:clamp(24px,3vw,40px);line-height:1.28;letter-spacing:-.035em}.pull{border-left:6px solid var(--acid);padding-left:23px;margin-top:35px;font-size:22px;line-height:1.4}.research{background:#e8e9e1}.programmes{border-top:1px solid var(--ink)}.programme{display:grid;grid-template-columns:100px minmax(250px,1fr) minmax(250px,.95fr) 36px;gap:25px;padding:30px 0;border-bottom:1px solid #aeb3aa;align-items:start}.num{font-family:'DM Mono';font-size:12px;padding-top:9px}.num span{background:var(--acid);padding:6px 8px}.programme h3{font-size:clamp(25px,3.2vw,45px);line-height:1.1;letter-spacing:-.05em;font-weight:500;margin:0}.programme p{font-size:14px;line-height:1.65;color:#414b43;margin:4px 0 0}.expand{background:none;border:1px solid var(--ink);border-radius:50%;height:35px;width:35px;font-size:24px;line-height:1}.programme .topics{display:none;grid-column:2/4;padding:10px 0 5px}.programme.open .topics{display:block}.topics ul{display:grid;grid-template-columns:1fr 1fr;gap:11px 30px;list-style:none;padding:0;margin:0}.topics li{border-top:1px solid #b4b9af;padding-top:10px;font-size:13px}.programme.open .expand{background:var(--acid)}.editorial-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:7%}.editorial-grid>div:first-child{border-top:1px solid var(--ink);padding-top:22px}.editorial-grid p{font-size:18px;line-height:1.7}.types{border-top:1px solid var(--ink)}.type{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px}.type span{font-size:18px}.type small{font-family:'DM Mono';font-size:11px;color:var(--muted)}.dark-section{background:var(--dark);color:var(--paper)}.dark-section .section-header{border-color:#a4aba1}.events-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.event{border-top:1px solid #7c867d;padding:22px 0 40px}.event .mono{color:var(--acid)}.event h3{font-family:'Instrument Serif';font-weight:400;font-size:clamp(30px,3.2vw,48px);line-height:1.1;margin:25px 0 14px}.event p{max-width:510px;font-size:14px;line-height:1.7;color:#c6cbc3}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%}.contact-grid p{font-size:20px;line-height:1.6;margin:0}.contact-types{border-top:1px solid var(--ink)}.contact-types div{padding:20px 0;border-bottom:1px solid var(--line);font-size:16px}.footer{background:var(--acid);padding:35px 0 25px}.footer-top{display:flex;justify-content:space-between;align-items:start;gap:30px}.footer-logo{font-size:clamp(90px,18vw,270px);line-height:.8;font-weight:700;letter-spacing:-.11em;margin:55px 0 20px}.footer-bottom{display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:18px;gap:20px}.footer .mono{font-size:10px}.top-link{font-family:'DM Mono';font-size:11px;text-transform:uppercase}.pill{display:inline-block;background:var(--acid);color:var(--ink);padding:8px 12px;font-family:'DM Mono';font-size:11px;text-transform:uppercase}.status{color:var(--muted);font-size:12px}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:var(--acid);padding:10px;z-index:100}
-@media(max-width:900px){.mast-inner{min-height:82px}.mark{height:52px;width:52px;font-size:22px}.nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:18px 5%;border-bottom:1px solid var(--ink);flex-direction:column;align-items:stretch;gap:3px}.nav.open{display:flex}.nav a{padding:13px}.menu-toggle{display:block}.hero{padding-top:35px}.hero-title{font-size:clamp(66px,12vw,120px)}.hero-lower,.about-grid,.editorial-grid,.contact-grid{grid-template-columns:1fr}.hero-lower{gap:30px}.section{padding:75px 0}.section-header{grid-template-columns:1fr;gap:24px}.programme{grid-template-columns:60px 1fr 38px;gap:14px}.programme p{grid-column:2/3}.programme .expand{grid-column:3;grid-row:1}.programme .topics{grid-column:2/4}.visual-inner{grid-template-columns:1fr 180px}.visual-right svg{width:170px}}
-@media(max-width:560px){.shell{padding:0 6%}.brandname{font-size:11px}.hero-top .mono:last-child{display:none}.hero-title{font-size:clamp(55px,13vw,83px);margin:38px 0 28px}.hero-statement{font-size:22px}.visual-inner{padding:45px 6%;grid-template-columns:1fr;min-height:350px}.visual-right{position:absolute;right:5%;bottom:15px;opacity:.35}.visual-right svg{width:160px}.visual h2{position:relative;z-index:2}.programme{grid-template-columns:46px 1fr 35px}.programme h3{font-size:27px}.topics ul{grid-template-columns:1fr}.events-grid{grid-template-columns:1fr}.footer-top,.footer-bottom{flex-direction:column}.footer-logo{margin:55px 0 40px}.section-title{font-size:46px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root {
+  --paper:#f6f2eb;
+  --ink:#171b19;
+  --muted:#626762;
+  --green:#c8ff37;
+  --line:#b8b9b2;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"DM Sans",sans-serif;
+}
+a {color:inherit;text-decoration:none}
+button {font:inherit;cursor:pointer}
+.shell {
+  width:min(100% - 9%,1540px);
+  margin:auto;
+}
+.mono {
+  font-family:"DM Mono",monospace;
+  font-size:12px;
+  letter-spacing:.02em;
+}
+header {
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  padding:22px 0 15px;
+  border-bottom:1px solid var(--ink);
+  gap:30px;
+  position:relative;
+  z-index:10;
+}
+.brand {
+  font-size:21px;
+  font-weight:700;
+  letter-spacing:-1px;
+  line-height:1.08;
+}
+nav {
+  display:flex;
+  gap:35px;
+  flex-wrap:wrap;
+  padding-top:8px;
+}
+nav a {
+  font-family:"DM Mono",monospace;
+  font-size:12px;
+  font-weight:500;
+  padding-bottom:5px;
+}
+nav a:hover {
+  box-shadow:inset 0 -5px var(--green);
+}
+.menu-button {
+  display:none;
+  background:transparent;
+  border:1px solid var(--ink);
+  padding:9px 12px;
+}
+.hero {
+  position:relative;
+  min-height:465px;
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+}
+.hero-art {
+  position:absolute;
+  inset:0;
+  background-image:url("istanbul-bosphorus-charcoal.webp");
+  background-position:center center;
+  background-size:100% 100%;
+  background-repeat:no-repeat;
+  z-index:0;
+}
+.hero-inner {
+  position:relative;
+  z-index:1;
+  padding:35px 0 45px;
+  width:100%;
+}
+.hero h1 {
+  font-size:clamp(54px,6vw,100px);
+  line-height:.96;
+  letter-spacing:-.065em;
+  font-weight:700;
+  margin:0;
+  max-width:740px;
+}
+.underlined {
+  display:inline-block;
+  box-shadow:inset 0 -0.105em var(--green);
+}
+.subtitle {
+  font-family:"Instrument Serif",serif;
+  font-style:italic;
+  font-size:clamp(25px,3vw,43px);
+  margin:22px 0 0;
+  line-height:1.1;
+}
+.section {
+  padding:85px 0;
+  border-top:1px solid var(--line);
+}
+.section-heading {
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  gap:45px;
+  margin-bottom:48px;
+}
+.section-label {
+  font-family:"DM Mono",monospace;
+  font-size:12px;
+}
+.section-title {
+  font-size:clamp(37px,5vw,75px);
+  letter-spacing:-.055em;
+  line-height:1.04;
+  font-weight:500;
+  margin:0;
+}
+.section-title em,
+.feature em {
+  font-family:"Instrument Serif",serif;
+  font-weight:400;
+}
+.green-underline {
+  box-shadow:inset 0 -0.13em var(--green);
+}
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:7%;
+  padding:25px 0 70px;
+}
+.about-lead {
+  font-size:clamp(26px,2.7vw,43px);
+  line-height:1.32;
+  letter-spacing:-.035em;
+  margin:0;
+}
+.about-text {
+  font-size:17px;
+  line-height:1.75;
+}
+.about-text p:first-child {margin-top:0}
+.aim {
+  margin-top:40px;
+  border-left:7px solid var(--green);
+  padding-left:22px;
+  font-size:20px;
+  line-height:1.5;
+}
+.features {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border-top:1px solid var(--line);
+  padding:30px 0 55px;
+}
+.feature {
+  font-size:clamp(21px,2.1vw,33px);
+  line-height:1.12;
+  letter-spacing:-.025em;
+  padding:0 23px;
+  border-right:1px solid var(--line);
+}
+.feature:first-child {padding-left:0}
+.feature:last-child {border:0}
+.programme {
+  display:grid;
+  grid-template-columns:85px 1.1fr 1fr;
+  gap:35px;
+  padding:35px 0;
+  border-top:1px solid var(--line);
+}
+.programme-number {
+  font-family:"DM Mono",monospace;
+  font-size:13px;
+  background:var(--green);
+  width:max-content;
+  height:max-content;
+  padding:8px;
+}
+.programme h3 {
+  font-size:clamp(25px,2.7vw,40px);
+  line-height:1.12;
+  font-weight:500;
+  letter-spacing:-.035em;
+  margin:0;
+}
+.programme p {
+  margin:0 0 15px;
+  line-height:1.65;
+}
+.programme ul {
+  margin:0;
+  padding-left:20px;
+  line-height:1.8;
+  color:#424742;
+}
+.publication-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:0 45px;
+}
+.publication {
+  border-top:1px solid var(--line);
+  padding:25px 0 35px;
+}
+.publication h3 {
+  font-size:29px;
+  font-weight:500;
+  margin:0 0 12px;
+}
+.publication p {line-height:1.7}
+.dark-section {
+  background:var(--ink);
+  color:var(--paper);
+  padding:85px 0;
+}
+.dark-section .section-title {
+  color:var(--paper);
+}
+.event {
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  gap:35px;
+  border-top:1px solid #555a55;
+  padding:25px 0;
+}
+.event h3 {
+  font-size:25px;
+  margin:0;
+  font-weight:500;
+}
+.event p {margin:0;line-height:1.7}
+.contact-copy {
+  max-width:760px;
+  font-size:21px;
+  line-height:1.65;
+}
+footer {
+  border-top:1px solid var(--line);
+  padding:35px 0 50px;
+  display:flex;
+  justify-content:space-between;
+  gap:25px;
+}
+footer strong {font-size:21px}
+footer p {color:var(--muted)}
+@media(max-width:900px) {
+  .shell {width:90%}
+  nav {gap:15px}
+  .hero {min-height:420px}
+  .hero h1 {font-size:clamp(52px,8vw,76px)}
+  .features {grid-template-columns:repeat(2,1fr);gap:25px}
+  .feature:nth-child(2) {border:0}
+  .programme {grid-template-columns:55px 1fr}
+  .programme > div:last-child {grid-column:2}
+}
+@media(max-width:650px) {
+  .shell {width:90%}
+  header {align-items:center}
+  .brand {font-size:17px}
+  .menu-button {display:block}
+  nav {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:var(--paper);
+    padding:25px;
+    border:1px solid var(--line);
+    flex-direction:column;
+    gap:20px;
+  }
+  nav.open {display:flex}
+  .hero {
+    min-height:540px;
+    align-items:flex-start;
+  }
+  .hero-art {
+    background-size:contain;
+    background-position:center bottom;
+  }
+  .hero-inner {padding-top:40px}
+  .hero h1 {
+    font-size:clamp(47px,11vw,70px);
+  }
+  .subtitle {
+    font-size:27px;
+    max-width:330px;
+  }
+  .section {padding:55px 0}
+  .section-heading,
+  .about-grid,
+  .publication-grid,
+  .event {
+    grid-template-columns:1fr;
+    gap:20px;
+  }
+  .about-grid {padding:30px 0}
+  .features {gap:0}
+  .feature {
+    font-size:23px;
+    padding:20px 12px;
+    border-bottom:1px solid var(--line);
+  }
+  .feature:first-child {padding-left:12px}
+  .programme {
+    grid-template-columns:1fr;
+    gap:15px;
+  }
+  .programme > div:last-child {grid-column:1}
+  footer {flex-direction:column}
+}
 </style>
 </head>
-<body><a class="skip" href="#main">Skip to content</a>
-<header class="mast" id="top"><div class="shell mast-inner"><a class="brand" href="#top" aria-label="IIG home"><div class="mark">IIG</div><div class="brandname">ISTANBUL INSTITUTE<br>FOR GEOPOLITICS</div></a><button class="menu-toggle mono" aria-expanded="false" aria-controls="navigation">MENU +</button><nav class="nav" id="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#events">Events</a><a class="contact-link" href="#contact">Contact ↗</a></nav></div></header>
-<main id="main"><section class="hero shell" aria-labelledby="hero-heading"><div class="hero-top"><span class="mono eyebrow"><span class="dot"></span> Independent research & dialogue</span><span class="mono">Istanbul · Europe / Asia</span></div><h1 class="hero-title" id="hero-heading">A place for<br><em class="highlight">geopolitical</em><br>perspectives.</h1><div class="hero-lower"><div class="hero-statement">Bringing together academic insight and professional experience to examine the forces shaping international affairs.</div><div class="hero-aside"><p>Based in Istanbul. Open to ideas, disciplines and perspectives from across the world.</p><a href="#about" aria-label="Learn about the institute" class="arrow">↘</a></div></div></section>
-<section class="visual" aria-label="Istanbul as a crossroads"><div class="visual-grid"></div><div class="visual-inner"><div><div class="mono" style="color:var(--acid);margin-bottom:28px">41° N / 29° E &nbsp; — &nbsp; The crossroads</div><h2>Between continents.<br><i>Across perspectives.</i></h2></div><div class="visual-right"><svg viewBox="0 0 340 300" fill="none" aria-hidden="true"><circle cx="170" cy="150" r="115" stroke="#c8ff37" stroke-width="1.3"/><circle cx="170" cy="150" r="80" stroke="#c8ff37" opacity=".5"/><circle cx="170" cy="150" r="43" stroke="#c8ff37" opacity=".5"/><path d="M55 150H285M170 35V265M89 69L251 231M251 69L89 231" stroke="#c8ff37" opacity=".55"/><circle cx="170" cy="150" r="6" fill="#c8ff37"/><path d="M170 150L257 79" stroke="#c8ff37" stroke-width="2"/><circle cx="257" cy="79" r="5" fill="#c8ff37"/></svg></div></div></section>
-<section class="section shell" id="about"><div class="section-header"><div class="section-label">01 / ABOUT IIG</div><h2 class="section-title">A meeting point<br>for <em>ideas and expertise.</em></h2></div><div class="about-grid"><div><p class="large">The Istanbul Institute for Geopolitics is an independent, internationally oriented platform for research, dialogue and intellectual exchange.</p><div class="pull">Our aim is to make Istanbul a hub for meaningful geopolitical discussion across borders and disciplines.</div></div><div><p>IIG seeks to bring together academics, researchers, policymakers, diplomats and professionals to examine the political, economic, technological and security challenges shaping the contemporary world.</p><p>Located at the intersection of Europe and Asia, Istanbul has long connected political traditions, commercial networks and intellectual communities. IIG seeks to turn that geographical position into a platform for cross-regional dialogue.</p><p>Through research programmes, publications, conferences, roundtables and seminars, the Institute aims to encourage rigorous analysis, diverse perspectives and constructive exchange between scholarship and practice.</p></div></div></section>
-<section class="section research" id="research"><div class="shell"><div class="section-header"><div class="section-label">02 / RESEARCH</div><h2 class="section-title">Four programmes.<br><em>One interconnected world.</em></h2></div><div class="programmes">
-<article class="programme"><div class="num"><span>01</span></div><h3>Emerging Technology<br>and Risks</h3><p>Examining how technological innovation is reshaping global power, strategic competition and international security.</p><button class="expand" aria-expanded="false" aria-label="Expand Emerging Technology and Risks topics">+</button><div class="topics"><div class="mono" style="margin-bottom:15px">ETRP / Research themes</div><ul><li>Artificial intelligence and geopolitical competition</li><li>Cybersecurity and cyber conflict</li><li>Technological sovereignty and strategic autonomy</li><li>Digital infrastructure and dependencies</li><li>Space technologies and security</li><li>Critical and dual-use technologies</li><li>Technology governance</li><li>Emerging technological risks</li></ul></div></article>
-<article class="programme"><div class="num"><span>02</span></div><h3>Economics<br>and Trade</h3><p>Exploring economic statecraft, trade networks, resource competition and the geopolitics of interdependence.</p><button class="expand" aria-expanded="false" aria-label="Expand Economics and Trade topics">+</button><div class="topics"><div class="mono" style="margin-bottom:15px">ETP / Research themes</div><ul><li>Geoeconomics and economic statecraft</li><li>International trade and governance</li><li>Sanctions and trade restrictions</li><li>Supply chains and resilience</li><li>Energy and resource security</li><li>Critical minerals</li><li>Trade corridors and connectivity</li><li>Economic fragmentation</li></ul></div></article>
-<article class="programme"><div class="num"><span>03</span></div><h3>Defence and<br>Military Strategy</h3><p>Analyzing military power, defence policies, strategic doctrine and the evolving character of warfare.</p><button class="expand" aria-expanded="false" aria-label="Expand Defence and Military Strategy topics">+</button><div class="topics"><div class="mono" style="margin-bottom:15px">DMSP / Research themes</div><ul><li>Military strategy and doctrine</li><li>Defence policy and modernization</li><li>Deterrence and strategic stability</li><li>Military innovation</li><li>Maritime and naval strategy</li><li>Air, space and multidomain operations</li><li>Defence industries and capabilities</li><li>Alliances and strategic partnerships</li></ul></div></article>
-<article class="programme"><div class="num"><span>04</span></div><h3>International Security<br>and Conflict</h3><p>Investigating security challenges, regional conflicts, geopolitical competition and transformations in the international order.</p><button class="expand" aria-expanded="false" aria-label="Expand International Security and Conflict topics">+</button><div class="topics"><div class="mono" style="margin-bottom:15px">ISCP / Research themes</div><ul><li>Great-power relations</li><li>Regional conflicts and security dynamics</li><li>Conflict prevention and resolution</li><li>Diplomacy and mediation</li><li>International security institutions</li><li>Hybrid and non-traditional threats</li><li>Regional security architectures</li><li>Transnational security risks</li></ul></div></article>
-</div></div></section>
-<section class="section shell" id="publications"><div class="section-header"><div class="section-label">03 / PUBLICATIONS</div><h2 class="section-title">Research made<br><em>accessible.</em></h2></div><div class="editorial-grid"><div><span class="pill">Publications forthcoming</span><p>Our publication programme will bring together evidence-based analysis, scholarly research and expert perspectives on the issues shaping global affairs. IIG aims to make complex geopolitical questions accessible to researchers, practitioners and interested readers.</p><p class="status">Individual articles and reports will appear here as they are published.</p></div><div class="types"><div class="type"><span>Research papers</span><small>01</small></div><div class="type"><span>Policy briefs</span><small>02</small></div><div class="type"><span>Analysis & commentary</span><small>03</small></div><div class="type"><span>Reports</span><small>04</small></div></div></div></section>
-<section class="section dark-section" id="events"><div class="shell"><div class="section-header"><div class="section-label">04 / EVENTS</div><h2 class="section-title">The value of<br><em>being in dialogue.</em></h2></div><div class="events-grid"><div class="event"><div class="mono">01 / Proposed flagship initiative</div><h3>Istanbul Geopolitics Forum</h3><p>Envisioned as an international gathering of scholars, policymakers, diplomats and professionals examining major geopolitical trends and challenges.</p></div><div class="event"><div class="mono">02 / Expert exchange</div><h3>Roundtables & policy dialogues</h3><p>Focused conversations designed to encourage substantive discussion of emerging international issues and cross-regional perspectives.</p></div><div class="event"><div class="mono">03 / Public engagement</div><h3>Seminars & lectures</h3><p>Opportunities to engage with researchers and experienced practitioners through thematic discussions and public lectures.</p></div><div class="event"><div class="mono">04 / Cross-border access</div><h3>Workshops & online discussions</h3><p>Specialized and virtual formats that support interdisciplinary exchange and participation beyond Istanbul.</p></div></div><p class="mono" style="margin-top:25px;color:#aab5a8">Event calendar and registration details will be announced when available.</p></div></section>
-<section class="section shell" id="contact"><div class="section-header"><div class="section-label">05 / CONTACT</div><h2 class="section-title">Start a<br><em>conversation.</em></h2></div><div class="contact-grid"><p>IIG welcomes inquiries from academics, researchers, professionals and institutions interested in its research, events and activities. Official contact information will be published here.</p><div class="contact-types"><div>General inquiries <span style="float:right">↗</span></div><div>Research & publications <span style="float:right">↗</span></div><div>Events & collaboration <span style="float:right">↗</span></div><p class="status" style="font-size:12px;margin-top:20px">Contact channels are being established. No form submissions are collected on this prototype.</p></div></div></section></main>
-<footer class="footer"><div class="shell"><div class="footer-top"><div class="mono">Istanbul Institute for Geopolitics<br>Independent research & dialogue</div><a class="top-link" href="#top">Back to top ↑</a></div><div class="footer-logo">IIG.</div><div class="footer-bottom"><span class="mono">Where geopolitical perspectives meet.</span><span class="mono">Istanbul · Türkiye</span></div></div></footer>
-<script>const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.nav');toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open);toggle.textContent=open?'CLOSE ×':'MENU +'});document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='MENU +'}));document.querySelectorAll('.expand').forEach(b=>b.addEventListener('click',()=>{const item=b.closest('.programme'),open=item.classList.toggle('open');b.setAttribute('aria-expanded',open);b.textContent=open?'−':'+'}));</script>
-</body></html>
+
+<body>
+
+<div class="shell">
+<header>
+  <a class="brand" href="#home">
+    Istanbul<br>Institute for<br>Geopolitics
+  </a>
+  <button class="menu-button" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Toggle navigation">MENU ☰</button>
+  <nav>
+    <a href="#about">01 / ABOUT IIG</a>
+    <a href="#research">02 / RESEARCH</a>
+    <a href="#publications">03 / PUBLICATIONS</a>
+    <a href="#events">04 / EVENTS</a>
+    <a href="#contact">05 / CONTACT</a>
+  </nav>
+</header>
+</div>
+
+<section class="hero" id="home">
+  <div class="hero-art"></div>
+  <div class="shell hero-inner">
+    <h1>
+      <span class="underlined">Istanbul</span><br>
+      Institute for<br>
+      Geopolitics
+    </h1>
+    <p class="subtitle">Between continents. Across perspectives.</p>
+  </div>
+</section>
+
+<main>
+
+<section class="shell" id="about">
+  <div class="about-grid">
+    <div>
+      <p class="about-lead">
+        The Istanbul Institute for Geopolitics is an independent, internationally oriented platform for research, dialogue and intellectual exchange.
+      </p>
+      <div class="aim">
+        Our aim is to make Istanbul a hub for meaningful geopolitical discussion across borders and disciplines.
+      </div>
+    </div>
+    <div class="about-text">
+      <p>IIG seeks to bring together academics, researchers, policymakers, diplomats and professionals to examine the political, economic, technological and security challenges shaping the contemporary world.</p>
+      <p>Located at the intersection of Europe and Asia, Istanbul has long connected political traditions, commercial networks and intellectual communities. IIG seeks to turn that geographical position into a platform for cross-regional dialogue.</p>
+      <p>Through research programmes, publications, conferences, roundtables and seminars, the Institute aims to encourage rigorous analysis, diverse perspectives and constructive exchange between scholarship and practice.</p>
+    </div>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      A meeting point<br>
+      for <em class="green-underline">ideas and expertise.</em>
+    </div>
+    <div class="feature">
+      Research made<br>
+      <em class="green-underline">accessible.</em>
+    </div>
+    <div class="feature">
+      Policy-relevant<br>
+      <span class="green-underline">analysis.</span>
+    </div>
+    <div class="feature">
+      A platform for<br>
+      <span class="green-underline">strategic dialogue.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="research">
+<div class="shell">
+  <div class="section-heading">
+    <div class="section-label">02 / RESEARCH</div>
+    <h2 class="section-title">Four fields of <em class="green-underline">inquiry.</em></h2>
+  </div>
+
+  <article class="programme">
+    <div class="programme-number">01</div>
+    <h3>Emerging Technology<br>and Risks</h3>
+    <div>
+      <p>The Emerging Technology and Risks Programme (ETRP) examines how technological developments are reshaping international relations, strategic competition and global security.</p>
+      <ul>
+        <li>Artificial intelligence and geopolitics</li>
+        <li>Cybersecurity and cyber conflict</li>
+        <li>Technological sovereignty</li>
+        <li>Critical and dual-use technologies</li>
+        <li>Space technologies and security</li>
+        <li>Technology governance and emerging risks</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="programme">
+    <div class="programme-number">02</div>
+    <h3>Economics<br>and Trade</h3>
+    <div>
+      <p>The Economics and Trade Programme (ETP) explores the relationship between economic power, global interdependence and geopolitical developments.</p>
+      <ul>
+        <li>Geoeconomics and economic statecraft</li>
+        <li>International trade and economic governance</li>
+        <li>Economic sanctions and restrictions</li>
+        <li>Supply chains and economic resilience</li>
+        <li>Energy geopolitics and critical resources</li>
+        <li>Trade corridors and infrastructure connectivity</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="programme">
+    <div class="programme-number">03</div>
+    <h3>Defence and<br>Military Strategy</h3>
+    <div>
+      <p>The Defence and Military Strategy Programme (DMSP) examines military power, defence policy, strategic doctrines and the changing character of warfare.</p>
+      <ul>
+        <li>Military strategy and strategic doctrine</li>
+        <li>Defence policy and modernization</li>
+        <li>Deterrence and strategic stability</li>
+        <li>Military innovation and emerging technologies</li>
+        <li>Maritime security and naval strategy</li>
+        <li>Defence industries and military alliances</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="programme">
+    <div class="programme-number">04</div>
+    <h3>International Security<br>and Conflict</h3>
+    <div>
+      <p>The International Security & Conflict Programme (ISCP) examines international security, geopolitical competition, regional instability and armed conflict.</p>
+      <ul>
+        <li>Great-power relations and international order</li>
+        <li>Regional conflicts and security dynamics</li>
+        <li>Conflict prevention and resolution</li>
+        <li>Diplomacy, mediation and peace processes</li>
+        <li>International security institutions</li>
+        <li>Hybrid threats and regional security</li>
+      </ul>
+    </div>
+  </article>
+</div>
+</section>
+
+<section class="section" id="publications">
+<div class="shell">
+  <div class="section-heading">
+    <div class="section-label">03 / PUBLICATIONS</div>
+    <h2 class="section-title">Research made <em class="green-underline">accessible.</em></h2>
+  </div>
+  <div class="publication-grid">
+    <article class="publication">
+      <h3>Research Papers</h3>
+      <p>In-depth studies examining geopolitical developments, international trends and strategic challenges.</p>
+    </article>
+    <article class="publication">
+      <h3>Policy Briefs</h3>
+      <p>Concise, evidence-based assessments of geopolitical issues and their implications for decision-makers.</p>
+    </article>
+    <article class="publication">
+      <h3>Analysis & Commentary</h3>
+      <p>Timely expert perspectives addressing contemporary international developments and emerging geopolitical trends.</p>
+    </article>
+    <article class="publication">
+      <h3>Reports</h3>
+      <p>Thematic research publications, expert assessments and findings from collaborative initiatives.</p>
+    </article>
+  </div>
+</div>
+</section>
+
+<section class="dark-section" id="events">
+<div class="shell">
+  <div class="section-heading">
+    <div class="section-label">04 / EVENTS</div>
+    <h2 class="section-title">A meeting point for <em class="green-underline">dialogue.</em></h2>
+  </div>
+  <div class="event">
+    <h3>Conferences & Forums</h3>
+    <p>International gatherings bringing together experts to examine major geopolitical developments and strategic challenges.</p>
+  </div>
+  <div class="event">
+    <h3>Expert Roundtables</h3>
+    <p>Focused discussions encouraging substantive exchange among academics, policymakers and practitioners.</p>
+  </div>
+  <div class="event">
+    <h3>Seminars & Lectures</h3>
+    <p>Public and specialist events exploring geopolitical questions, current research and international developments.</p>
+  </div>
+  <div class="event">
+    <h3>Workshops & Online Dialogues</h3>
+    <p>Interdisciplinary workshops, webinars and virtual discussions connecting participants across geographical boundaries.</p>
+  </div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="shell">
+  <div class="section-heading">
+    <div class="section-label">05 / CONTACT</div>
+    <h2 class="section-title">Start a <em class="green-underline">conversation.</em></h2>
+  </div>
+  <div class="contact-copy">
+    <p>The Istanbul Institute for Geopolitics welcomes inquiries from academics, researchers, policymakers, diplomats, professionals and organizations interested in its research and activities.</p>
+    <p>For general inquiries, research contributions, events or collaboration opportunities, please contact the Institute through its official communication channels.</p>
+    <p><em>Official contact information will be added here.</em></p>
+  </div>
+</div>
+</section>
+
+</main>
+
+<footer class="shell">
+  <div>
+    <strong>Istanbul Institute for Geopolitics</strong>
+    <p>Between continents. Across perspectives.</p>
+  </div>
+  <div class="mono">
+    ISTANBUL · TÜRKIYE<br>
+    © IIG
+  </div>
+</footer>
+
+</body>
+</html>
